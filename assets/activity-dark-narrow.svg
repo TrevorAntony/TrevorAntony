@@ -2,9 +2,9 @@
 <rect width="420" height="360" rx="10" fill="#0d1117"/>
 <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
 <text x="44" y="30" font-size="12" fill="#8b949e" letter-spacing="1.5">CONTRIBUTIONS · LAST 45 DAYS</text>
-<text x="44" y="60" font-size="28" font-weight="600" fill="#e6edf3">1,930</text>
-<text x="146" y="60" font-size="13" fill="#f85149">-11% vs the 45 days before</text>
-<text x="44" y="84" font-size="12" fill="#8b949e" text-anchor="start">8,253 in the last year · longest streak 36 d · current 0 d</text>
+<text x="44" y="60" font-size="28" font-weight="600" fill="#e6edf3">1,935</text>
+<text x="146" y="60" font-size="13" fill="#f85149">-10% vs the 45 days before</text>
+<text x="44" y="84" font-size="12" fill="#8b949e" text-anchor="start">8,258 in the last year · longest streak 36 d · current 1 d</text>
 <line x1="44" x2="404" y1="252.0" y2="252.0" stroke="rgba(240,246,252,0.08)"/>
 <text x="36" y="256.0" font-size="10" fill="#8b949e" text-anchor="end">0</text>
 <line x1="44" x2="404" y1="182.0" y2="182.0" stroke="rgba(240,246,252,0.08)"/>
@@ -143,8 +143,9 @@
 <rect x="381.5" y="289.9" width="5.0" height="30.1" fill="#3fb950" opacity="0.4"/>
 <line x1="392.0" x2="392.0" y1="191.7" y2="203.1" stroke="#f85149" stroke-width="1"/>
 <rect x="389.5" y="191.7" width="5.0" height="9.8" fill="#f85149"><title>Sat 12 Dec: 0 contributions</title></rect>
-<line x1="400.0" x2="400.0" y1="201.6" y2="211.1" stroke="#f85149" stroke-width="1"/>
-<rect x="397.5" y="201.6" width="5.0" height="8.2" fill="#f85149"><title>Sun 13 Dec: 0 contributions</title></rect>
-<path d="M48.0,133.6 L56.0,149.9 L64.0,151.5 L72.0,170.0 L80.0,178.3 L88.0,196.8 L96.0,187.9 L104.0,181.4 L112.0,177.2 L120.0,171.3 L128.0,164.7 L136.0,166.1 L144.0,168.5 L152.0,177.7 L160.0,181.2 L168.0,185.6 L176.0,192.7 L184.0,199.7 L192.0,200.0 L200.0,199.8 L208.0,194.2 L216.0,195.3 L224.0,195.9 L232.0,194.3 L240.0,192.7 L248.0,188.6 L256.0,188.8 L264.0,193.0 L272.0,194.6 L280.0,187.5 L288.0,189.3 L296.0,188.7 L304.0,197.7 L312.0,200.5 L320.0,202.7 L328.0,200.6 L336.0,209.7 L344.0,209.8 L352.0,215.0 L360.0,207.6 L368.0,206.9 L376.0,205.3 L384.0,202.2 L392.0,202.5 L400.0,202.5" fill="none" stroke="#d29922" stroke-width="1.4" stroke-linejoin="round" opacity="0.9"/>
+<line x1="400.0" x2="400.0" y1="201.6" y2="208.4" stroke="#f85149" stroke-width="1"/>
+<rect x="397.5" y="201.6" width="5.0" height="6.9" fill="#f85149"><title>Sun 13 Dec: 5 contributions</title></rect>
+<rect x="397.5" y="310.4" width="5.0" height="9.6" fill="#f85149" opacity="0.4"/>
+<path d="M48.0,133.6 L56.0,149.9 L64.0,151.5 L72.0,170.0 L80.0,178.3 L88.0,196.8 L96.0,187.9 L104.0,181.4 L112.0,177.2 L120.0,171.3 L128.0,164.7 L136.0,166.1 L144.0,168.5 L152.0,177.7 L160.0,181.2 L168.0,185.6 L176.0,192.7 L184.0,199.7 L192.0,200.0 L200.0,199.8 L208.0,194.2 L216.0,195.3 L224.0,195.9 L232.0,194.3 L240.0,192.7 L248.0,188.6 L256.0,188.8 L264.0,193.0 L272.0,194.6 L280.0,187.5 L288.0,189.3 L296.0,188.7 L304.0,197.7 L312.0,200.5 L320.0,202.7 L328.0,200.6 L336.0,209.7 L344.0,209.8 L352.0,215.0 L360.0,207.6 L368.0,206.9 L376.0,205.3 L384.0,202.2 L392.0,202.5 L400.0,201.9" fill="none" stroke="#d29922" stroke-width="1.4" stroke-linejoin="round" opacity="0.9"/>
 <text x="404" y="102" font-size="10" fill="#d29922" text-anchor="end">7-day average</text>
 </g></svg>
